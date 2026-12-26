@@ -13,7 +13,7 @@ st.title("🌙 Zippto Night Owl")
 st.subheader("Are late-night orders making or losing money?")
 
 # Load data
-orders = pd.read_csv("zippto_since_launch_orders.zip", compression="zip")
+orders = pd.read_csv("zippto_since_launch_orders.csv.gz", compression="gzip")
 
 answers = pd.read_csv("zippto_final_business_answers.csv")
 
