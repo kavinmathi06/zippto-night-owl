@@ -30,5 +30,11 @@ This project analyzes grocery delivery orders across four cities over 16 weeks t
 - `zippto_since_launch_orders.csv.gz` – Cleaned order dataset
 - `zippto_final_business_answers.csv` – Business analysis results
 
+## CFO Report
+
+[View the CFO Report](https://docs.google.com/document/d/1QrTLyF9ugOAJ4gUjVhASkCAkBH6QT22fOTnGChqs7_o/edit?usp=sharing)
+
+[View CFO Report Summary](CFO_Report.md)
+
 ### 👩‍💻 Author
 Kavinmathi S
